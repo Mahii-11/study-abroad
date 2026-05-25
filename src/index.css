@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+}
+
+
+/* কন্টিনিউয়াস ইনফিনিটি স্ক্রল অ্যানিমেশন */
+@keyframes infiniteScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* এই ক্লাসটি আমরা রিঅ্যাক্ট কম্পোনেন্টে ব্যবহার করব */
+.animate-infinite-scroll {
+  display: flex;
+  width: max-content;
+  animation: infiniteScroll 25s linear infinite;
+}
+
+/* হোভার করলে স্লাইডার থামানোর জন্য */
+.animate-infinite-scroll:hover {
+  animation-play-state: paused;
+}
