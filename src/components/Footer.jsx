@@ -51,9 +51,9 @@ export default function Footer() {
 
   // কন্টাক্ট তথ্যের জন্য আইকন অ্যারে অবজেক্ট (ইমোজির পরিবর্তে রিয়্যাক্ট আইকন)
   const contactInfo = [
-    { icon: <LuPhone size={18} className="text-indigo-400" />, title: 'Call Us', info: '+1 (800) 123-4567' },
-    { icon: <LuMail size={18} className="text-indigo-400" />, title: 'Email Us', info: 'support@eduvisa.com' },
-    { icon: <LuMapPin size={18} className="text-indigo-400" />, title: 'Visit Us', info: 'New York, USA' },
+    { icon: <LuPhone size={18} className="text-orange-400" />, title: 'Call Us', info: '+1 (800) 123-4567' },
+    { icon: <LuMail size={18} className="text-orange-400" />, title: 'Email Us', info: 'support@eduvisa.com' },
+    { icon: <LuMapPin size={18} className="text-orange-400" />, title: 'Visit Us', info: 'New York, USA' },
   ];
 
   return (
@@ -83,7 +83,7 @@ export default function Footer() {
               <motion.button
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 rounded-lg font-semibold transition-colors text-sm cursor-pointer"
+                className="px-6 py-3 bg-orange-600 hover:bg-orange-700 rounded-lg font-semibold transition-colors text-sm cursor-pointer"
               >
                 Subscribe
               </motion.button>
@@ -103,7 +103,7 @@ export default function Footer() {
         >
           {/* Brand section */}
           <motion.div variants={itemVariants} className="sm:col-span-2 md:col-span-1">
-            <h2 className="text-2xl font-black bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent mb-4 tracking-tight">
+            <h2 className="text-2xl font-black bg-gradient-to-r from-orange-400 to-purple-400 bg-clip-text text-transparent mb-4 tracking-tight">
               EduVisa
             </h2>
             <p className="text-slate-400 text-sm mb-5 leading-relaxed">
@@ -116,7 +116,7 @@ export default function Footer() {
                   key={idx}
                   href={social.url}
                   whileHover={{ scale: 1.1, y: -2 }}
-                  className="w-9 h-9 rounded-full bg-slate-800 hover:bg-indigo-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors shadow-sm"
+                  className="w-9 h-9 rounded-full bg-slate-800 hover:bg-orange-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors shadow-sm"
                 >
                   {social.icon}
                 </motion.a>
@@ -134,7 +134,7 @@ export default function Footer() {
                     <motion.a
                       href="#"
                       whileHover={{ x: 4 }}
-                      className="text-slate-400 hover:text-indigo-400 transition-colors text-sm font-medium inline-block"
+                      className="text-slate-400 hover:text-orange-400 transition-colors text-sm font-medium inline-block"
                     >
                       {link}
                     </motion.a>

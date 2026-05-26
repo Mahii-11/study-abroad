@@ -228,7 +228,7 @@ const ContactUs = () => {
             <div className="pt-4">
               <button
                 type="submit"
-                className="w-full bg-emerald-400 hover:bg-emerald-500 text-black font-bold py-3.5 px-4 rounded-full flex items-center justify-center gap-2 shadow-md transition duration-300 transform hover:-translate-y-0.5"
+                className="w-full bg-slate-700 hover:bg-black cursor-pointer text-white font-bold py-3.5 px-4 rounded-full flex items-center justify-center gap-2 shadow-md transition duration-300 transform hover:-translate-y-0.5"
               >
                 Start My FREE Consultation
                 <FaChevronRight className="text-xs" />
