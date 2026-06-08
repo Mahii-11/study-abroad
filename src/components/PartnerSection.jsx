@@ -10,11 +10,7 @@ const partnerUniversities = [
   { id: 4, name: "University of Gloucestershire", logo: "/logo/logo-4.webp" },
   { id: 5, name: "StudyGroup", logo: "/logo/logo-5.webp" },
   { id: 6, name: "International Business Academy", logo: "/logo/logo-6.webp" },
-  {
-    id: 7,
-    name: "Canterbury Christ Church University",
-    logo: "/logo/logo-7.webp",
-  },
+  { id: 7, name: "Canterbury Christ Church University", logo: "/logo/logo-7.webp", },
   { id: 8, name: "University of Debrecen", logo: "/logo/logo-8.webp" },
   { id: 9, name: "University of Roehampton London", logo: "/logo/logo-9.webp" },
   { id: 10, name: "University of Tasmania", logo: "/logo/logo-10.webp" },

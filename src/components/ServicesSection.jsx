@@ -17,7 +17,6 @@ export default function ServicesSection() {
       description: "We filter through thousands of global universities to match you with the exact right program for your career goals.",
       bgClass: "bg-orange-50/70 border-orange-100/60 hover:bg-orange-100/50",
       iconBg: "bg-orange-500/10 text-orange-600",
-      // কাস্টম কার্ভ: ওপরের বামে এবং নিচের ডানে বড় রাউন্ড
       curveClass: "rounded-tl-[40px] rounded-br-[40px] rounded-tr-xl rounded-bl-xl"
     },
     {
@@ -27,7 +26,6 @@ export default function ServicesSection() {
       description: "Our certified experts guide you through the intricate visa process, ensuring flawless documentation and high success rates.",
       bgClass: "bg-stone-50 border-stone-200/60 hover:bg-stone-100/60",
       iconBg: "bg-black/5 text-black",
-      // অল্টারনেট কার্ভ স্টাইল (ওপরের ডানে এবং নিচের বামে বড় রাউন্ড)
       curveClass: "rounded-tr-[40px] rounded-bl-[40px] rounded-tl-xl rounded-br-xl"
     },
     {
